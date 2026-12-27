@@ -1,0 +1,5 @@
+1. One-Time Setup (Enroll Keyslot)
+sudo systemd-cryptenroll --fido2-device=auto --fido2-with-client-pin=yes /dev/disk/by-uuid/2011xxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
+
+Then run a one-time test:
+sudo systemd-cryptsetup attach nvme_stick500 /dev/disk/by-uuid/2011xxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx none fido2-device=auto

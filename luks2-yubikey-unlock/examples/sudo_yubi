@@ -1,0 +1,5 @@
+<USER> ALL=(root) NOPASSWD: \
+  /usr/lib/systemd/systemd-cryptsetup attach nvme_stick500 /dev/disk/by-uuid/2011xxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx none fido2-device=auto, \
+  /usr/lib/systemd/systemd-cryptsetup detach nvme_stick500, \
+  /usr/bin/mount /dev/mapper/nvme_stick500 /mnt/nvme_stick500, \
+  /usr/bin/umount /mnt/nvme_stick500

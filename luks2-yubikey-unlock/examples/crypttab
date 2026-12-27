@@ -1,0 +1,1 @@
+nvme_stick500  UUID=2011xxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx  none  luks,noauto,fido2-device=auto
